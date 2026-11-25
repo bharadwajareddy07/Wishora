@@ -1,6 +1,21 @@
 # ⭐⭐ Give a star if you are helped by this repo 🙏⭐⭐
 # Happy Birthday
+## Original Project & Attribution
 
+Wishora is a customized version of the original
+Birthday-Website created by Shizuka.
+
+Original repository:
+https://github.com/Shizu-ka/Birthday-Website
+
+Original creator: Shizuka
+
+Original license:
+Creative Commons Attribution-NonCommercial 4.0 International
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Modifications have been made to the original project
+for the Wishora website.
 <img width="1920" height="881" alt="preview" src="https://github.com/user-attachments/assets/264fa78c-3edb-48ca-9f4a-2816e92e3d72" />
 
 
