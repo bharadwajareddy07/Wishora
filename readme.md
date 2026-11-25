@@ -8,7 +8,12 @@
 
 URL: http://tiny.cc/brthday-web
 
-Technology Used: HTML5 CSS3 jQuery
+Technology Used: HTML5, CSS3, Bootstrap 3, jQuery, PWA (Web App Manifest & Service Worker)
+
+## Latest Updates
+- **Mobile & Tablet Responsive:** Added responsive layouts for the cake, profile photo, album gallery, balloons, birthday messages, and bottom controls across desktop, tablet, and mobile viewports.
+- **Progressive Web App (PWA):** Added `manifest.json`, service worker (`sw.js`) for offline caching of local assets, and app icons (`assets/images/icons/icon-192.png`, `assets/images/icons/icon-512.png`).
+- **CSS Fix:** Fixed a syntax issue in `css/stylesheet.css` (`@keyframes bannar_come`).
 
 ## UPDATE V.2
 - Reorganized Files, assets, css, js.
@@ -18,10 +23,14 @@ Technology Used: HTML5 CSS3 jQuery
 - Changed font.
 - Fixed Bug.
 
-You can find the legacy codes on https://github.com/Shizu-ka/Birthday-Website/tree/legacy
+You can find the legacy codes on  https://github.com/bharadwajareddy07/Wishora
 
-## Future Plan
-- idk maybe make the website responsive or just block usage on mobile.
+## Running Locally (Required for PWA / Service Worker)
+```bash
+npm install
+npm run server-node
+```
+Then open `http://localhost:8081` in your browser. You can install the app to your device from the browser's install prompt / "Add to Home Screen".
 
 ## FAQ
 ### How can i change the picture?
