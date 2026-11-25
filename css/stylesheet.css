@@ -5,6 +5,11 @@
   font-style: normal;
 }
 
+html,
+body {
+	overflow-x: hidden;
+}
+
 body {
 	/*background-color: #FFDAB9;	*/
 	background-color: #000;
@@ -13,7 +18,6 @@ body {
 	-o-transition:background-color linear 5s;
 	-ms-transition:background-color linear 5s;
 	transition:background-color linear 5s;
-	overflow-x:hidden;
 }
 
 /* Overlay */
@@ -35,6 +39,7 @@ body {
 .lightbox img {
   max-width: 90%;
   max-height: 90%;
+  object-fit: contain;
   border-radius: 10px;
   box-shadow: 0 8px 25px rgba(0,0,0,0.5);
   animation: fadeIn 0.3s ease;
@@ -1022,6 +1027,7 @@ audio {
 
 .bannar {
 	max-width: 100%;
+	height: auto;
 	-webkit-transform:translate(0px,-500px);
 	-moz-transform:translate(0px,-500px);
 	-o-transform:translate(0px,-500px);
@@ -1366,9 +1372,73 @@ audio {
 
 
 
-    /*controlling tablet width*/
-    /*@media only screen and (max-width: 720px){
-    	.container {
-    		-webkit-transform: scale(0.9);
-    	}
-    }*/
+    /* Responsive styles for tablet and mobile */
+    @media only screen and (max-width: 991px) {
+      .can-zoom {
+        right: 15px;
+        top: 265px;
+        width: 130px;
+      }
+
+      .message p {
+        font-size: 40px;
+      }
+    }
+
+    @media only screen and (max-width: 767px) {
+      .bulb {
+        width: 34px;
+        height: 34px;
+        background-size: 34px 34px;
+      }
+
+      .bulb-holder {
+        height: 46px;
+        padding-left: 4px;
+        padding-right: 4px;
+      }
+
+      .can-zoom {
+        position: static;
+        width: 140px;
+        flex-basis: 100%;
+        margin: 4px auto 0;
+      }
+
+      .balloons {
+        width: 50px;
+        height: 92px;
+        background-size: 50px 92px;
+      }
+
+      .balloons h2 {
+        font-size: 26px;
+        margin-top: 12px;
+      }
+
+      .cake-cover {
+        margin-top: 20px;
+      }
+
+      .message {
+        position: fixed;
+        top: 52%;
+        width: 92%;
+      }
+
+      .message p {
+        font-size: 28px;
+        margin: 10px 0;
+      }
+
+      .navbar-fixed-bottom {
+        padding: 8px 12px;
+      }
+
+      .navbar-fixed-bottom .btn-primary {
+        white-space: normal;
+        max-width: 100%;
+        font-size: 13px;
+        padding: 8px 14px;
+      }
+    }
